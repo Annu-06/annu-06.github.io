@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Annu Singh — Power Platform &amp; .NET Developer</title>
+  <meta name="description" content="Portfolio of Annu Singh, Power Platform and .NET Fusion Developer building enterprise automation, approval workflows, SQL Server backends, and Power BI dashboards." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Annu Singh</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#capabilities">Stack</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero / Introduction -->
+    <section class="hero">
+      <div class="hero-layout">
+        <div class="hero-intro">
+          <div class="availability-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to Power Platform &amp; .NET Fusion roles &middot; Gurugram / Delhi NCR / Hybrid
+          </div>
+
+          <h1>
+            Enterprise automation with Power Platform, .NET, and SQL Server.
+          </h1>
+
+          <p class="lead">
+            Application Developer at <strong>Samphire I.T. Solutions</strong>, delivering production systems on-site for the <strong>United Nations India Country Office (UNDP)</strong>. I architect and maintain ASP.NET Core web applications, REST APIs, and optimized SQL Server stored procedures alongside role-based Power Apps, multi-stage Power Automate workflows, and Power BI dashboards serving 300+ internal staff.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">View Projects</a>
+            <a href="https://www.linkedin.com/in/annu-singh-97494939b" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+            <button type="button" class="btn btn-ghost" data-copy="annu41160@gmail.com">Copy Email</button>
+            <a href="https://github.com/Annu-06" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub</a>
+          </div>
+        </div>
+
+        <aside class="hero-summary-card" aria-label="Profile overview">
+          <p class="summary-card-title">Profile Snapshot</p>
+          <dl class="quick-facts">
+            <div>
+              <dt>Current Role</dt>
+              <dd>Application Developer &middot; Samphire I.T. (UNDP India)</dd>
+            </div>
+            <div>
+              <dt>Core Stack</dt>
+              <dd>Power Apps, Power Automate, ASP.NET Core, SQL Server, Power BI</dd>
+            </div>
+            <div>
+              <dt>Scale Delivered</dt>
+              <dd>300+ active internal users &middot; 8 enterprise apps &amp; dashboards</dd>
+            </div>
+            <div>
+              <dt>Education</dt>
+              <dd>B.Tech in Computer Science (87%) &middot; AKTU, 2024</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Selected Projects & Case Studies -->
+    <section id="work" class="section">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Selected Work</p>
+          <h2>Projects &amp; Case Studies</h2>
+        </div>
+        <div class="filter-group" role="tablist" aria-label="Filter projects by stack">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (8)</button>
+          <button type="button" class="filter-btn" data-filter="power-platform" role="tab" aria-selected="false">Power Platform</button>
+          <button type="button" class="filter-btn" data-filter="dotnet" role="tab" aria-selected="false">.NET &amp; SQL</button>
+          <button type="button" class="filter-btn" data-filter="power-bi" role="tab" aria-selected="false">Power BI</button>
+        </div>
+      </div>
+
+      <p class="section-note">
+        Note: Because these systems run internally for UNDP India, live screenshots with staff data are omitted for confidentiality. Each entry documents the system architecture, constraints, and implementation approach.
+      </p>
+
+      <div class="case-list">
+        <!-- 01: GST Approval App -->
+        <article class="case-card" data-category="power-platform">
+          <div class="case-top">
+            <div class="case-meta">
+              <span class="case-number">01</span>
+              <span class="case-tag">Power Apps</span>
+              <span class="case-tag">Power Automate</span>
+              <span class="case-tag">SharePoint Lists</span>
+              <span class="case-tag">Reporting</span>
+            </div>
+            <h3>GST Invoice &amp; Asset Approval App</h3>
+            <p class="case-summary">
+              Migrated inefficient document-library submissions into a structured Power Apps portal with dynamic procurement-type routing, CA and Finance monthly document export dashboards, and automated item-level permission backfills.
+            </p>
+          </div>
+
+          <div class="case-body">
+            <div class="case-grid">
+              <div>
+                <h4>The Problem With the Old Setup</h4>
+                <p>
+                  Submissions previously lived in a SharePoint Document Library, which made structured form validation, attachment grouping, and monthly GST reporting difficult across Asset, Finance, and Chartered Accountant (CA) teams.
+                </p>
+                <h4>Technical Decisions &amp; Fix</h4>
+                <ul>
+                  <li>Rebuilt the intake experience in <strong>Power Apps</strong> backed by a <strong>SharePoint List with attachments</strong> so metadata and invoice files stay cleanly coupled per request.</li>
+                  <li>Created a <strong>Power Automate</strong> approval flow that routes dynamically based on the selected <em>Procurement Type</em> field and notifies both approver and requestor at every stage.</li>
+                  <li>Built a monthly GST reporting dashboard exporting direct links to attached documents for Finance and CA review.</li>
+                  <li><strong>Edge case solved:</strong> CA approvers lacked access to older historical list items, so I built a Power Automate permission flow to grant item-level access across all existing records cleanly.</li>
+                </ul>
+              </div>
+
+              <div class="case-side">
+                <div class="arch-box">
+                  <div class="arch-title">Approval &amp; Access Architecture</div>
+                  <div class="arch-steps">
+                    <div class="arch-node">Power Apps Intake Form <span>SharePoint List + Attachments</span></div>
+                    <div class="arch-arrow" aria-hidden="true">&darr;</div>
+                    <div class="arch-node">Procurement Type Router <span>Power Automate Conditions</span></div>
+                    <div class="arch-arrow" aria-hidden="true">&darr;</div>
+                    <div class="arch-node">Item-Level Access Sync <span>Historical CA Permissions</span></div>
+                    <div class="arch-arrow" aria-hidden="true">&darr;</div>
+                    <div class="arch-node accent-node">Monthly GST Report <span>Direct Attachment Links</span></div>
+                  </div>
+                </div>
+
+                <div class="preview-slot">
+                  <div class="preview-bar">
+                    <span></span><span></span><span></span>
+                    <small>Sanitized UI Preview &middot; Dummy Data</small>
+                  </div>
+                  <div class="preview-placeholder">
+                    <div class="wire-row w-60"></div>
+                    <div class="wire-split">
+                      <div class="wire-card"></div>
+                      <div class="wire-card"></div>
+                    </div>
+                    <div class="wire-row w-80"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="outcome-strip">
+              <strong>Outcome:</strong> Streamlined 100+ invoices per cycle with traceable rejection and resubmission logs and zero manual attachment chasing for monthly CA audits.
+            </div>
+          </div>
+        </article>
+
+        <!-- 02: .NET — Room Booking System -->
+        <article class="case-card" data-category="dotnet">
+          <div class="case-top">
+            <div class="case-meta">
+              <span class="case-number">02</span>
+              <span class="case-tag">ASP.NET Core</span>
+              <span class="case-tag">C#</span>
+              <span class="case-tag">SQL Server</span>
+              <span class="case-tag">JavaScript</span>
+            </div>
+            <h3>Room Booking System (.NET)</h3>
+            <p class="case-summary">
+              Internal meeting and conference room scheduling web application built with ASP.NET Core and SQL Server to centralize reservations, prevent double bookings, and manage room availability across teams.
+            </p>
+          </div>
+
+          <div class="case-body">
+            <div class="case-grid">
+              <div>
+                <h4>Core Capabilities</h4>
+                <ul>
+                  <li>Built interactive room search, time-slot availability checks, and booking submission screens using ASP.NET Core, JavaScript, HTML, and CSS.</li>
+                  <li>Implemented SQL Server conflict-validation queries and stored procedures to prevent overlapping reservations for the same room and time window.</li>
+                  <li>Added role-based booking controls, cancellation and rescheduling flows, and automated confirmation updates for internal staff.</li>
+                </ul>
+              </div>
+
+              <div class="case-side">
+                <div class="arch-box">
+                  <div class="arch-title">Booking &amp; Conflict Flow</div>
+                  <div class="arch-steps">
+                    <div class="arch-node">Room &amp; Slot Selection UI <span>ASP.NET Core / JS</span></div>
+                    <div class="arch-arrow" aria-hidden="true">&darr;</div>
+                    <div class="arch-node">Overlap &amp; Rule Validation <span>SQL Server Stored Procedures</span></div>
+                    <div class="arch-arrow" aria-hidden="true">&darr;</div>
+                    <div class="arch-node accent-node">Confirmed Reservation <span>Role Access &amp; Booking Log</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03: .NET — Internal Document Approval & Signing -->
+        <article class="case-card" data-category="dotnet">
+          <div class="case-top">
+            <div class="case-meta">
+              <span class="case-number">03</span>
+              <span class="case-tag">ASP.NET Core</span>
+              <span class="case-tag">SQL Server</span>
+              <span class="case-tag">JavaScript</span>
+              <span class="case-tag">PDF Signing</span>
+            </div>
+            <h3>Internal Document Approval &amp; PDF Signing Platform</h3>
+            <p class="case-summary">
+              Replaced per-request DocuSign licensing (~$2 per request) with an internal ASP.NET Core signing and multi-level approval web application running at zero extra per-document cost.
+            </p>
+          </div>
+
+          <div class="case-body">
+            <div class="case-grid">
+              <div>
+                <h4>Why It Was Needed</h4>
+                <p>
+                  External DocuSign usage was restricted internally because per-request fees (~$2 per request) added up rapidly across routine office approvals. Operations needed an immediate internal solution with PDF security and verifiable sign-offs.
+                </p>
+                <h4>What I Built</h4>
+                <ul>
+                  <li>Built UI modules in ASP.NET Core, Razor Pages, JavaScript, HTML, and CSS supporting multi-attachment uploads and configurable sequential approver chains.</li>
+                  <li>Integrated virtual signature capture and PDF security so approvers can sign digitally directly inside the browser.</li>
+                  <li>Implemented automated PDF stamping upon approval along with an embedded audit log capturing approver identity, timestamps, and approver IP addresses.</li>
+                </ul>
+              </div>
+
+              <div class="case-side">
+                <div class="arch-box">
+                  <div class="arch-title">Request &amp; Signing Flow</div>
+                  <div class="arch-steps">
+                    <div class="arch-node">Upload PDF + Attachments <span>ASP.NET Core / Razor</span></div>
+                    <div class="arch-arrow" aria-hidden="true">&darr;</div>
+                    <div class="arch-node">Sequential Approver Routing <span>SQL Server State</span></div>
+                    <div class="arch-arrow" aria-hidden="true">&darr;</div>
+                    <div class="arch-node">Virtual Signature + Security <span>Browser Sign-Off</span></div>
+                    <div class="arch-arrow" aria-hidden="true">&darr;</div>
+                    <div class="arch-node accent-node">Stamped PDF + Audit Log <span>Timestamp &amp; IP Recorded</span></div>
+                  </div>
+                </div>
+
+                <div class="preview-slot">
+                  <div class="preview-bar">
+                    <span></span><span></span><span></span>
+                    <small>Sanitized UI Preview &middot; Dummy Data</small>
+                  </div>
+                  <div class="preview-placeholder">
+                    <div class="wire-row w-70"></div>
+                    <div class="wire-box">
+                      <div class="wire-badge">PDF Stamp + IP Audit Log</div>
+                    </div>
+                    <div class="wire-row w-50"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="outcome-strip">
+              <strong>Outcome:</strong> Eliminated ~$2 per request external signing fees for internal approvals (running solely on existing annual hosting) while maintaining complete IP and timestamp audit readiness.
+            </div>
+          </div>
+        </article>
+
+        <!-- 04: .NET — MPC & DC Procurement Portal -->
+        <article class="case-card" data-category="dotnet">
+          <div class="case-top">
+            <div class="case-meta">
+              <span class="case-number">04</span>
+              <span class="case-tag">ASP.NET Core</span>
+              <span class="case-tag">C#</span>
+              <span class="case-tag">REST APIs</span>
+              <span class="case-tag">SQL Server</span>
+            </div>
+            <h3>MPC &amp; DC Procurement System (Micropurchasing &amp; Direct Contracting)</h3>
+            <p class="case-summary">
+              Enterprise procurement web modules in ASP.NET Core and SQL Server handling Micropurchasing (MPC) and Direct Contracting (DC) requests, policy-aligned approvals, and ongoing operations enhancements.
+            </p>
+          </div>
+
+          <div class="case-body">
+            <ul>
+              <li>Enhanced and maintained MPC and DC procurement workflows alongside Position Request, Travel, Overtime, and Inventory Management modules to match updated organizational policies.</li>
+              <li>Built role-based authorization rules, REST API integrations, and optimized SQL Server stored procedures and views to improve data retrieval speed and cut recurring production defects by ~60–70%.</li>
+              <li>Managed UAT cycles, regression testing, bug fixes, and technical knowledge-transfer documentation for Procurement and Finance stakeholders.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 05: Power BI — Delivery Tracker Dashboard -->
+        <article class="case-card" data-category="power-bi">
+          <div class="case-top">
+            <div class="case-meta">
+              <span class="case-number">05</span>
+              <span class="case-tag">Power BI</span>
+              <span class="case-tag">Data Modeling</span>
+              <span class="case-tag">Operational Analytics</span>
+            </div>
+            <h3>Delivery Tracker Dashboard</h3>
+            <p class="case-summary">
+              Power BI executive and operations dashboard consolidating delivery milestones, pending actions, and turnaround timelines so teams can identify bottlenecks without manual spreadsheet follow-ups.
+            </p>
+          </div>
+
+          <div class="case-body">
+            <div class="case-grid">
+              <div>
+                <ul>
+                  <li>Structured multi-source operational tracking data into clean Power BI models with drill-down views by department, status, and timeline.</li>
+                  <li>Highlighted overdue items, stage-wise bottlenecks, and delivery completion trends for programme and operations leads.</li>
+                </ul>
+              </div>
+              <div class="case-side">
+                <div class="preview-slot no-top-margin">
+                  <div class="preview-bar">
+                    <span></span><span></span><span></span>
+                    <small>Power BI Preview &middot; Dummy Data</small>
+                  </div>
+                  <div class="preview-placeholder">
+                    <div class="wire-split">
+                      <div class="wire-card"></div>
+                      <div class="wire-card"></div>
+                    </div>
+                    <div class="wire-row w-80"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 06: Power BI — HR Recruitment Dashboard -->
+        <article class="case-card" data-category="power-bi">
+          <div class="case-top">
+            <div class="case-meta">
+              <span class="case-number">06</span>
+              <span class="case-tag">Power BI</span>
+              <span class="case-tag">HR Analytics</span>
+              <span class="case-tag">Data Visualization</span>
+            </div>
+            <h3>HR Recruitment Dashboard</h3>
+            <p class="case-summary">
+              Interactive Power BI recruitment analytics dashboard giving HR teams real-time visibility into open positions, pipeline stages, candidate status, and hiring cycle timelines.
+            </p>
+          </div>
+
+          <div class="case-body">
+            <div class="case-grid">
+              <div>
+                <ul>
+                  <li>Built stage-by-stage hiring funnel visuals tracking requisitions from opening through shortlisting, interviews, and onboarding.</li>
+                  <li>Enabled HR stakeholders to filter by unit, position type, and status—replacing manual recruitment status reports.</li>
+                </ul>
+              </div>
+              <div class="case-side">
+                <div class="preview-slot no-top-margin">
+                  <div class="preview-bar">
+                    <span></span><span></span><span></span>
+                    <small>Power BI Preview &middot; Dummy Data</small>
+                  </div>
+                  <div class="preview-placeholder">
+                    <div class="wire-split">
+                      <div class="wire-card"></div>
+                      <div class="wire-card"></div>
+                    </div>
+                    <div class="wire-row w-60"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 07: Power Apps + BI — HR Staff App -->
+        <article class="case-card" data-category="power-platform power-bi">
+          <div class="case-top">
+            <div class="case-meta">
+              <span class="case-number">07</span>
+              <span class="case-tag">Power Apps</span>
+              <span class="case-tag">Power Automate</span>
+              <span class="case-tag">Power BI</span>
+              <span class="case-tag">SharePoint</span>
+            </div>
+            <h3>HR Staff Data Management &amp; Analytics App</h3>
+            <p class="case-summary">
+              Centralized 500+ staff records, contract timelines, movement history, and security metadata into dual role-scoped Power Apps, proactive expiry flows, and a live Power BI leadership dashboard.
+            </p>
+          </div>
+
+          <div class="case-body">
+            <div class="case-grid">
+              <div>
+                <h4>Architecture &amp; Governance</h4>
+                <ul>
+                  <li>Designed a structured SharePoint data model separating staff profiles, contract milestones, internal movements, and security attributes.</li>
+                  <li>Split user access across two Power Apps: a restricted submission app for designated user groups and a dedicated HR-only management app to protect sensitive data.</li>
+                  <li>Automated <strong>15-day advance contract expiry alerts</strong> and record-change notifications in Power Automate so renewals never slip through the cracks.</li>
+                  <li>Built a Power BI dashboard giving leadership real-time visibility into staff strength, gender diversity metrics, contract expiries, and security distribution.</li>
+                </ul>
+              </div>
+
+              <div class="case-side">
+                <div class="arch-box">
+                  <div class="arch-title">Data &amp; Role Separation</div>
+                  <div class="arch-steps">
+                    <div class="arch-node">Submission App &amp; HR App <span>Role-Restricted Access</span></div>
+                    <div class="arch-arrow" aria-hidden="true">&darr;</div>
+                    <div class="arch-node">SharePoint Master Model <span>500+ Staff Records</span></div>
+                    <div class="arch-arrow" aria-hidden="true">&darr;</div>
+                    <div class="arch-node accent-node">15-Day Expiry Alerts + Power BI <span>Proactive Compliance</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="outcome-strip">
+              <strong>Outcome:</strong> Eliminated fragmented HR spreadsheets across 500+ records and received recognition across UNDP India with interest from other country offices.
+            </div>
+          </div>
+        </article>
+
+        <!-- 08: Power Apps — UN ID Card App -->
+        <article class="case-card" data-category="power-platform">
+          <div class="case-top">
+            <div class="case-meta">
+              <span class="case-number">08</span>
+              <span class="case-tag">Power Apps</span>
+              <span class="case-tag">Power Automate</span>
+              <span class="case-tag">SharePoint</span>
+            </div>
+            <h3>UN ID Card Management App</h3>
+            <p class="case-summary">
+              Replaced Google Forms, Word documents, and back-and-forth emails with a role-based multi-team workflow handling requests, returns, printing, collection, and closure.
+            </p>
+          </div>
+
+          <div class="case-body">
+            <p>
+              Coordinating ID cards across Requestors, Approvers, Security, and HR previously caused incomplete Word forms and scattered email threads. I built role-specific Power Apps views backed by a Power Automate workflow covering approvals, returns, resubmissions, printing queues, collection sign-off, and audit-ready comment logs for 100+ annual requests.
+            </p>
+            <div class="outcome-strip">
+              <strong>Outcome:</strong> Cut average request processing time by ~60–75% and reduced rework from incomplete submissions by ~65%.
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Capabilities / Tech Stack -->
+    <section id="capabilities" class="section">
+      <p class="eyebrow">Technical Capabilities</p>
+      <h2>How I Combine Low-Code &amp; Pro-Code</h2>
+
+      <div class="cap-grid">
+        <div class="cap-card">
+          <h3>Power Platform &amp; M365</h3>
+          <p>Building structured internal apps and multi-stage workflows without sacrificing governance.</p>
+          <ul>
+            <li>Power Apps (Canvas Apps, Power Fx, Role-Based Screens)</li>
+            <li>Power Automate (Conditional Routing, Permissions, Alerts)</li>
+            <li>SharePoint Online (Lists, Libraries, Permission Models)</li>
+            <li>Dataverse &amp; Model-Driven Concepts (Expanding into PL-400)</li>
+          </ul>
+        </div>
+
+        <div class="cap-card">
+          <h3>.NET, APIs &amp; Frontend</h3>
+          <p>Using custom code whenever licensing, security, or workflow requirements outgrow low-code.</p>
+          <ul>
+            <li>C# &amp; ASP.NET Core (Razor Pages, Web APIs)</li>
+            <li>REST API Integration &amp; Role-Based Authorization</li>
+            <li>JavaScript, HTML5, CSS3</li>
+            <li>PDF Security, Virtual Signing &amp; Audit Logging</li>
+          </ul>
+        </div>
+
+        <div class="cap-card">
+          <h3>Data, BI &amp; Operations</h3>
+          <p>Turning operational workflow records into reliable SQL backends and leadership reporting.</p>
+          <ul>
+            <li>SQL Server (Stored Procedures, Views, Query Tuning)</li>
+            <li>Power BI (Operational &amp; Executive Dashboards)</li>
+            <li>MySQL &amp; Relational Data Modeling</li>
+            <li>UAT, Regression Testing, Root Cause Analysis &amp; KT Docs</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience" class="section">
+      <p class="eyebrow">Background</p>
+      <h2>Experience &amp; Education</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-date">Sep 2024 &ndash; Present</div>
+          <div class="timeline-content">
+            <h3>Application Developer (Power Platform &amp; .NET)</h3>
+            <p class="timeline-org">Samphire I.T. Solutions &middot; On-Site Deployment at United Nations India Country Office (UNDP)</p>
+            <p>
+              Collaborate directly with HR, Finance, Procurement, Security, and Programme stakeholders to gather operational requirements, build centralized Power Platform and ASP.NET Core applications, optimize SQL Server backends, and support 300+ active internal users.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">2020 &ndash; 2024</div>
+          <div class="timeline-content">
+            <h3>B.Tech in Computer Science &amp; Engineering</h3>
+            <p class="timeline-org">Dr. A.P.J. Abdul Kalam Technical University &middot; 87%</p>
+            <p>
+              CBSE Class XII (95.2%, 2020) &middot; CBSE Class X (88.4%, 2018) &mdash; Dev Samaj Vidya Niketan Senior Secondary School.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact-section">
+      <p class="eyebrow">Contact</p>
+      <h2>Let's Connect</h2>
+      <p class="contact-copy">
+        I am looking for Power Platform &amp; .NET Fusion Developer roles where I can build scalable enterprise workflows, Dataverse and SQL backends, and reporting solutions.
+      </p>
+
+      <div class="contact-grid">
+        <div class="contact-item">
+          <span class="contact-label">Email</span>
+          <div class="contact-value-row">
+            <a href="mailto:annu41160@gmail.com">annu41160@gmail.com</a>
+            <button type="button" class="mini-copy" data-copy="annu41160@gmail.com">Copy</button>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-label">Phone</span>
+          <div class="contact-value-row">
+            <a href="tel:+919625729046">+91 9625729046</a>
+            <button type="button" class="mini-copy" data-copy="+91 9625729046">Copy</button>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-label">LinkedIn</span>
+          <div class="contact-value-row">
+            <a href="https://www.linkedin.com/in/annu-singh-97494939b" target="_blank" rel="noopener noreferrer">linkedin.com/in/annu-singh-97494939b</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-label">Location</span>
+          <div class="contact-value-row">
+            <span>Gurugram, Haryana, India</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Annu Singh &middot; Power Platform &amp; .NET Developer</span>
+      <span>Built with HTML, CSS &amp; JavaScript</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
